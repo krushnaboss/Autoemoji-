@@ -15,7 +15,7 @@ const TARGET_IDS = [
 
 const EMOJI = '<a:crown:1582643241574989924>';
 
-client.once('ready', () => {
+client.once('clientReady', () => {
     console.log('Bot Online: ' + client.user.tag);
 });
 
